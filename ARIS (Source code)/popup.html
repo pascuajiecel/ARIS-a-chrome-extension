@@ -1,0 +1,60 @@
+    <title>ARIS</title>
+	      <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="popup.css">
+        <script src="popup.js"></script>
+  </head>
+  <body>
+
+    <div class="menu-header">
+      <h1>ARIS</h1>
+      <nav>
+        <a href="about.html">About</a>
+        <a href="help.html">Help</a>
+      </nav>
+    </div>
+
+    <div class="ARIS_main_controls">
+        <h1>ADAPTIVE RENDERING OF INTERFACES AND SHADES</h1>
+        <h2>Enhancing color recognition through</h2>
+        <h2>Daltonization algorithms for color-blind users.</h2>
+        <br>
+      <input id="ARIS-default" name="type" value="default" type="radio" tabindex="0">
+      <label for="ARIS-default">Default</label>
+      <br>
+      <hr>
+      <h1>Type:</h1>
+      <input id="ARIS-protanomaly" name="type" value="protanomaly" type="radio" tabindex="0">
+      <label for="ARIS-protanomaly">Protanomaly (Red weakness)</label>
+      <br>
+      <input id="ARIS-deuteranomaly" name="type" value="deuteranomaly" type="radio" tabindex="0">
+      <label for="ARIS-deuteranomaly">Deuteranomaly (Green weakness)</label>
+      <br>
+      <input id="ARIS-tritanomaly" name="type" value="tritanomaly" type="radio" tabindex="0">
+      <label for="ARIS-tritanomaly">Tritanomaly (Blue weakness)</label>
+      <hr>
+      <h1>Mode:</h1>
+      <input id="ARIS-simulate" name="mode" value="simulate" type="radio" tabindex="0">
+      <label for="ARIS-simulate">Simulate</label>
+      <br>
+      <input id="ARIS-daltonize" name="mode" value="daltonize" type="radio" tabindex="0">
+      <label for="ARIS-daltonize">Daltonize</label>
+      <br>
+      <hr>
+        <input id="ARIS-SimS" min="0" max="100" type="range">
+      <br>
+
+      <label for="ARIS-ColStrength">Color Strength (%): <span id="color-strength-value"></span></label>
+      <br>
+      <input id="ARIS-ColStrength" min="0" max="100" type="range" value="100">
+      <br>
+
+        <hr>
+        <input id="ARIS-img" type="checkbox" >
+        <div class="ARIS_text_center">
+          <button id="ARIS-savebutton" tabindex="0" title="Default" class="ARIS_save">Save settings
+          </button>
+        </div>
+
+    </div>
+  </body>
+</html>
